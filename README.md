@@ -1,50 +1,74 @@
-# Welcome to your Expo app 👋
+# Démo Authentification Clerk – Expo/React Native
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Bienvenue sur mon application de démonstration d’authentification, développée avec Expo, React Native, Clerk et Zod. Ce projet met en avant une intégration moderne de l’authentification utilisateur, avec une expérience fluide.
 
-## Get started
+![Capture d'écran](/assets/images/screen.png)
 
-1. Install dependencies
+## Présentation
+
+Cette application propose un parcours d’inscription et de connexion sécurisé grâce à [Clerk](https://clerk.com/docs/expo/getting-started/quickstart/), une solution d’authentification complète pour les applications mobiles et web. La validation des formulaires est assurée par [Zod](https://zod.dev/), garantissant la fiabilité des données côté client.
+
+### Fonctionnalités principales
+
+- Inscription et connexion avec Clerk (gestion des sessions, vérification email, etc.)
+- Validation des champs (email, mot de passe) avec Zod
+- Interface simple
+- Déconnexion sécurisée
+
+## Installation et lancement
+
+1. Clonez ce dépôt :
+
+   ```bash
+   git clone <url-du-repo>
+   cd <nom-du-dossier>
+   ```
+
+2. Ajoutez un fichier `.env` à la racine du projet avec la clé suivante (obtenue sur votre dashboard Clerk) :
+
+   ```env
+   EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY=Your_Key
+   ```
+
+3. Installez les dépendances :
 
    ```bash
    npm install
    ```
 
-2. Start the app
+4. Lancez l’application :
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+5. Scannez le QR code ou ouvrez l’app sur un simulateur/emulateur pour tester.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Structure du projet
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- `app/` : Contient les écrans principaux (authentification, accueil, etc.)
+- `components/` : Composants réutilisables (champs de formulaire, boutons, etc.)
+- `hooks/` : Hooks personnalisés pour la logique métier
+- `constants/` : Thèmes et constantes globales
 
-## Get a fresh project
+## Technologies utilisées
 
-When you're ready, run:
+- [Expo](https://expo.dev/) & React Native
+- [Clerk](https://clerk.com/docs/expo/getting-started/quickstart/) pour l’authentification
+- [Zod](https://zod.dev/) pour la validation des formulaires
+- [react-hook-form](https://react-hook-form.com/) pour la gestion des formulaires
 
-```bash
-npm run reset-project
-```
+## Pour aller plus loin
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- [Documentation Clerk](https://clerk.com/docs)
+- [Documentation Zod](https://zod.dev/)
+- [Expo – Guide du routage](https://docs.expo.dev/router/introduction/)
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+N’hésitez pas à explorer le code, à tester les différents parcours utilisateur et à adapter ce projet à vos besoins professionnels ou personnels.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+**Auteur : Kevin Nimi**  
+k.nimi73@gmail.com
